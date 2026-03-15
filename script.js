@@ -14,17 +14,17 @@ let total = km * rate;
 document.getElementById("result").innerHTML = "Estimated Fare: ₹" + total;
 }
 
-const toggle = document.getElementById("menuToggle");
+/*const toggle = document.getElementById("menuToggle");
 const nav = document.getElementById("navMenu");
 const links = nav.querySelectorAll("a");
 
 /* open menu */
-toggle.addEventListener("click", () => {
+/*toggle.addEventListener("click", () => {
 nav.classList.toggle("active");
-});
+});*/
 
 /* close menu after clicking link */
-links.forEach(link => {
+/*links.forEach(link => {
 link.addEventListener("click", () => {
 nav.classList.remove("active");
 });
