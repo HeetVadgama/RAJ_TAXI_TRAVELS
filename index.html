@@ -56,7 +56,7 @@
 </header>
 
 <!-- HERO -->
-<section class="hero-full" id="home">
+<section class="hero-full">
 
   <div class="hero-overlay">
     <div class="hero-text">
@@ -184,11 +184,27 @@
 </div>
 
 <div class="card" data-aos="fade-left">
-<h3>Traveller</h3>
-<img src="image/Traveller.jpg" alt="Traveller" style="width:100%; border-radius:10px; margin-bottom:15px;">
+<h3>Ubrania</h3>
+<img src="image/Ubrania.jpg" alt="Ubrania" style="width:100%; border-radius:10px; margin-bottom:15px;">
 <p>Group Travel</p>
 <div class="price">Depends On Seater</div>
 <p>12+ Seats • AC</p>
+</div>
+
+<div class="card" data-aos="fade-left">
+<h3>Traveller</h3>
+<img src="image/Traveller.jpg" alt="Traveller" style="width:100%; border-radius:10px; margin-bottom:15px;">
+<p>Family Trip</p>
+<div class="price">Depends On Seater</div>
+<p>10+ Seats • AC</p>
+</div>
+
+<div class="card" data-aos="fade-left">
+<h3>Kia Cerens</h3>
+<img src="image/Kia Cerens.png" alt="Kia Cerens" style="width:100%; border-radius:10px; margin-bottom:15px;">
+<p>Luxury Comfort</p>
+<div class="price">₹15/km</div>
+<p>7 seater</p>
 </div>
 
 </div>
@@ -205,6 +221,7 @@
 <option value="10">Ecco</option>
 <option value="12">Ertiga</option>
 <option value="19">Innova</option>
+<option value="15">Kia Cerens</option>
 <option value="22">Swift Desire</option>
 </select>
 
@@ -222,6 +239,20 @@
 <form data-aos="fade-up">
 <input type="text" id="name" placeholder="Your Name">
 <input type="tel" id="phone" placeholder="Phone Number">
+<label for="vehicle">Choose your car:</label>
+<select id="car" name="car">
+<option value="10">Ecco</option>
+<option value="12">Ertiga</option>
+<option value="19">Innova</option>
+<option value="15">Kia Cerens</option>
+<option value="01">Traveller</option>
+<option value="02">Ubrania</option>
+<option value="22">Swift Desire</option>
+</select>
+<div id="traveller" style="display:none; margin-top:10px;">
+    <label>Enter the Seat Requirements</label>
+    <input type="text" placeholder="Enter area">
+</div>
 <input type="text" id="Pickup" placeholder="Pickup Location">
 <input type="text" id="Drop" placeholder="Drop Location">
 <button type="button" onclick="sendWhatsApp()">Send via WhatsApp</button>

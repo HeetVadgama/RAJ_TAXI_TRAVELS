@@ -90,7 +90,26 @@ let name = document.getElementById("name")?.value || "";
 let phone = document.getElementById("phone")?.value || "";
 let Pickup = document.getElementById("Pickup")?.value || "";
 let Drop = document.getElementById("Drop")?.value || "";
-let message = `Hello, I want to book a taxi.%0AName: ${name}%0APhone: ${phone}%0APickup: ${Pickup}%0ADrop: ${Drop}%0AService: Rajkot to All Over India Airport Taxi`;
-
+let car = document.getElementById("car")?.value || "";
+let message = `Hello, I want to book a taxi.%0AName: ${name}%0APhone: ${phone}%0APickup: ${Pickup}%0ADrop: ${Drop}%0AName Of Car: ${car}%0Service: Rajkot to All Over India Airport Taxi`;
 window.open(`https://wa.me/917567783629?text=${message}`);
 }
+
+
+  const car = document.getElementById("car");
+  const traveller = document.getElementById("traveller");
+
+  carSelect.addEventListener("change", function () {
+    if (this.value === "Traveller" || this.value === "Ubrania") {
+      traveller.style.display = "block";
+    } else {
+      car.style.display = "none";
+    }
+  });
+
+
+  
+  window.onload = function () {
+    document.getElementById("car").selectedIndex = 0;
+    document.getElementById("rajkotField").style.display = "none";
+  };
