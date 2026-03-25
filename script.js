@@ -91,7 +91,8 @@ let phone = document.getElementById("phone")?.value || "";
 let Pickup = document.getElementById("Pickup")?.value || "";
 let Drop = document.getElementById("Drop")?.value || "";
 let car = document.getElementById("car")?.value || "";
-let message = `Hello, I want to book a taxi.%0AName: ${name}%0APhone: ${phone}%0APickup: ${Pickup}%0ADrop: ${Drop}%0AName Of Car: ${car}%0Service: Rajkot to All Over India Airport Taxi`;
+let seat = document.getElementById("seat")?.value || "";
+let message = `Hello, I want to book a taxi.%0AName: ${name}%0APhone: ${phone}%0APickup: ${Pickup}%0ADrop: ${Drop}%0AName Of Car: ${car}%0ANumber of Seats: ${seat}%0Service: Rajkot to All Over India Airport Taxi`;
 window.open(`https://wa.me/917567783629?text=${message}`);
 }
 
