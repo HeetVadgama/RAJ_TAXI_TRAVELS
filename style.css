@@ -545,7 +545,7 @@ width:100%;
 max-width:450px;
 }
 
-.contact input, .contact textarea, .contact select{
+.contact input, .contact textarea, .contact select, .contact {
 width:100%;
 padding:10px;
 margin:10px 0;
