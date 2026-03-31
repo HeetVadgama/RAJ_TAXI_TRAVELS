@@ -2,19 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://your-site-name.netlify.app/</loc>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/</loc>
   </url>
 
   <url>
-    <loc>https://your-site-name.netlify.app/#services</loc>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#services</loc>
   </url>
 
   <url>
-    <loc>https://your-site-name.netlify.app/#contact</loc>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#calculator</loc>
   </url>
 
   <url>
-    <loc>https://your-site-name.netlify.app/#about</loc>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#contact</loc>
+  </url>
+
+  <url>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#locate</loc>
+  </url>
+
+  <url>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#about</loc>
+  </url>
+  
+  <url>
+    <loc>https://raj-taxitravels-rajkot.netlify.app/#home</loc>
   </url>
 
 </urlset>
