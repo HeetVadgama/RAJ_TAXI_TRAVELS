@@ -86,31 +86,146 @@ setInterval(slideDestinations, 4000);*/
 
 /* WhatsApp Auto Message */
 function sendWhatsApp(){
+
 let name = document.getElementById("name")?.value || "";
+
 let phone = document.getElementById("phone")?.value || "";
+
 let Pickup = document.getElementById("Pickup")?.value || "";
+
 let Drop = document.getElementById("Drop")?.value || "";
-let car = document.getElementById("car")?.value || "";
+
 let seat = document.getElementById("seat")?.value || "";
-let message = `Hello, I want to book a taxi.%0AName: ${name}%0APhone: ${phone}%0APickup: ${Pickup}%0ADrop: ${Drop}%0AName Of Car: ${car}%0ANumber of Seats: ${seat}%0Service: Rajkot to All Over India Airport Taxi`;
-window.open(`https://wa.me/917567783629?text=${message}`);
+
+/* Car Name */
+let carSelect = document.getElementById("car");
+
+let car =
+carSelect.options[carSelect.selectedIndex].text;
+
+/* WhatsApp Message */
+let message =
+`Hello, I want to book a taxi.%0A
+Name: ${name}%0A
+Phone: ${phone}%0A
+Pickup: ${Pickup}%0A
+Drop: ${Drop}%0A
+Name Of Car: ${car}%0A
+Number of Seats: ${seat}%0A
+Thank you for providing this details we would appreciate your response and will connect you soon enjoy the happy ride with RAJ TAXI & TRAVELS RAJKOT.`;
+
+window.open(
+`https://wa.me/917567783629?text=${message}`
+);
+
 }
 
 
-  const car = document.getElementById("car");
-  const traveller = document.getElementById("traveller");
+const carSelect = document.getElementById("car");
 
-  carSelect.addEventListener("change", function () {
-    if (this.value === "Traveller" || this.value === "Ubrania") {
-      traveller.style.display = "block";
-    } else {
-      car.style.display = "none";
-    }
-  });
+const traveller = document.getElementById("traveller");
 
+if(carSelect){
+
+carSelect.addEventListener("change", function(){
+
+if(
+this.options[this.selectedIndex].text === "Traveller" ||
+this.options[this.selectedIndex].text === "Ubrania"
+){
+
+traveller.style.display = "block";
+
+}else{
+
+traveller.style.display = "none";
+
+}
+
+});
+
+}
 
   
   window.onload = function () {
     document.getElementById("car").selectedIndex = 0;
     document.getElementById("rajkotField").style.display = "none";
   };
+
+
+ /* ================= TRAVEL STORIES ================= */
+const storiesCarousel = document.querySelector(".stories-carousel");
+
+const cards = document.querySelectorAll(".story-card");
+
+const prevBtn = document.querySelector(".story-btn.prev");
+
+const nextBtn = document.querySelector(".story-btn.next");
+
+let currentIndex = 0;
+
+/* Update Slider */
+
+function updateCarousel(){
+
+const cardWidth = cards[0].offsetWidth + 25;
+
+/* Move slider */
+storiesCarousel.style.transform =
+`translateX(calc(50% - ${cardWidth/2}px - ${currentIndex * cardWidth}px))`;
+
+/* Active card */
+cards.forEach((card,index)=>{
+
+card.classList.remove("active");
+
+if(index === currentIndex){
+card.classList.add("active");
+}
+
+});
+
+}
+
+/* NEXT */
+nextBtn.addEventListener("click",()=>{
+
+currentIndex++;
+
+if(currentIndex >= cards.length){
+currentIndex = 0;
+}
+
+updateCarousel();
+
+});
+
+/* PREVIOUS */
+prevBtn.addEventListener("click",()=>{
+
+currentIndex--;
+
+if(currentIndex < 0){
+currentIndex = cards.length - 1;
+}
+
+updateCarousel();
+
+});
+
+/* AUTO SLIDE */
+
+setInterval(()=>{
+
+currentIndex++;
+
+if(currentIndex >= cards.length){
+currentIndex = 0;
+}
+
+updateCarousel();
+
+},4000);
+
+/* Initial */
+updateCarousel();
