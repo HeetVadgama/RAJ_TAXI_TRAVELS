@@ -112,7 +112,7 @@ Pickup: ${Pickup}%0A
 Drop: ${Drop}%0A
 Name Of Car: ${car}%0A
 Number of Seats: ${seat}%0A
-Thank you for providing this details we would appreciate your response and will connect you soon enjoy the happy ride with RAJ TAXI & TRAVELS RAJKOT.`;
+Thank you for providing this details we would appreciate your response and will connect you soon enjoy the happy ride with RAJ TAXI & TRAVELS RAJKOT.✈️🚘🚙🚍🤩`;
 
 window.open(
 `https://wa.me/917567783629?text=${message}`
